@@ -1,0 +1,1 @@
+Unzip the zip file in the “mod/assign/submission” folder of the Moodle directory and, if necessary, rename the folder to "author". Then visit your Moodle server's Site Administration -> Notifications page and Upgrade Moodles database,  -- OR -- Go to Administration > Site Administration > Install add-ons to install the author groups module directly from your Moodle installation.
